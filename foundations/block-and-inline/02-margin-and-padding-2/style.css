@@ -5,16 +5,25 @@ body {
 
 .card {
   width: 400px;
-  background: white;
+  background-color: white;
   margin: 16px auto;
+  padding: 10px;
+
 }
 
 .title,
 .content,
 .button-container {
+  margin-bottom: 10px;
+  font-size: 16px;
+  padding: 10px;
+  text-align: center;
   background: dodgerblue;
 }
 
 button {
-  background: white;
+  display: block;
+  margin: 0 auto;
+  padding: 10px 24px;
+
 }
